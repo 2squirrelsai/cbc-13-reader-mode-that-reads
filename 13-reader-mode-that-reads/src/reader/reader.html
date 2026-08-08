@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Reader</title>
+<link rel="stylesheet" href="reader.css"></head>
+<body>
+  <nav id="bar">
+    <select id="intent" aria-label="What to keep">
+      <option value="no-preamble">Skip the preamble</option>
+      <option value="recipe">Just the recipe</option>
+      <option value="methods">Methods only</option>
+      <option value="tables">Tables only</option>
+      <option value="code">Code only</option>
+      <option value="conclusion">Conclusion only</option>
+      <option value="custom">Something else…</option>
+    </select>
+    <input id="custom" type="text" placeholder="e.g. just the parts about licensing" hidden>
+    <button id="original" type="button">Show original</button>
+  </nav>
+  <p id="dropped" class="dropped" hidden></p>
+  <article id="content"></article>
+  <script type="module" src="reader.js"></script>
+</body>
+</html>
